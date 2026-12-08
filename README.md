@@ -1,9 +1,11 @@
 # MARCOACHING pour Android
 
-[Télécharger la version 0.19.0](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.0/Marcoaching-0.19.0.apk)
+[Télécharger la version 0.19.1](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.1/Marcoaching-0.19.1.apk)
 
-Installez cet APK par-dessus votre version actuelle de Marcoaching pour conserver vos profils, programmes et résultats.
+La recherche affiche d’abord les correspondances les plus directes. Les requêtes « Smith », « barre guidée », « multipower » et « smtih » retrouvent les 16 fiches à la Smith. En choisissant le matériel **Smith / barre guidée**, on peut ensuite filtrer par muscle.
 
-À partir de la 0.19.0, un bandeau dans l’application s’affiche lorsqu’une version plus récente est disponible. Touchez **Mettre à jour**, puis **Installer**. Android affiche la confirmation d’installation. Le téléchargement est accessible sans compte GitHub.
+Les alias ne créent pas de nouvelles fiches. Les variantes d’un même mouvement conservent leurs propres résultats.
+
+Si vous utilisez la 0.19.0, ouvrez Marcoaching pour installer la mise à jour depuis le bandeau. Android vous demandera de confirmer l’installation. Si vous utilisez une version antérieure, installez cet APK par-dessus votre version actuelle pour garder vos données.
 
 Android 8.0 minimum.
