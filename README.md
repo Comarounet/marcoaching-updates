@@ -1,9 +1,9 @@
 # MARCOACHING pour Android
 
-[Télécharger la version 0.19.2](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.2/Marcoaching-0.19.2.apk)
+[Télécharger la version 0.19.3](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.3/Marcoaching-0.19.3.apk)
 
-L’export du programme partage les séances, leurs exercices et leurs réglages. L’import ajoute les nouvelles séances dans **Tes séances**. Les créneaux, récurrences et exceptions du calendrier restent en place, y compris si le fichier vient d’une version précédente.
+Dans **Tes séances**, la carte **Explorer le programme** permet de consulter les séances et leurs exercices en lecture seule. Les illustrations, objectifs de séries, charges et temps de repos y sont visibles.
 
-Depuis la 0.19.0, ouvre Marcoaching et utilise le bandeau de mise à jour. Pour une version antérieure, installe cet APK par-dessus ta version actuelle pour garder tes données.
+Le bouton **Exporter le programme** se trouve dans cet écran. Le fichier partage les séances et leurs exercices sans inclure le calendrier. Le destinataire peut l’importer depuis **Tes séances**.
 
 Android 8.0 minimum.
