@@ -1,9 +1,9 @@
 # MARCOACHING pour Android
 
-[Télécharger la version 0.19.5](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.5/Marcoaching-0.19.5.apk)
+[Télécharger la version 0.19.6](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.6/Marcoaching-0.19.6.apk)
 
-Au démarrage d’une séance, les répétitions et le poids sont préremplis dans les champs, série par série, à partir de la dernière séance comparable enregistrée pour chaque exercice. Les séries supplémentaires validées la dernière fois sont également reprises.
+Les cartes de la séance affichent les répétitions, mètres, durées ou tours réellement validés, avec les charges saisies pour les exercices lestés. Le total reste neutre jusqu’à la validation de toutes les séries de l’exercice.
 
-Tu peux valider directement une série si les valeurs te conviennent, ou corriger ses champs. Modifier le poids d’une série ne remplace pas les charges des autres séries reprises de l’historique.
+Une fois l’exercice terminé, le total devient vert s’il atteint ou dépasse le plus élevé des objectifs prévus au programme et réalisés la dernière fois. Il est rouge en dessous. Par exemple, avec 40 m prévus et 50 m réalisés précédemment, 40 m s’affichent en rouge et 50 m en vert.
 
 Android 8.0 minimum.
