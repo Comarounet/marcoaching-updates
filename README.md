@@ -1,9 +1,9 @@
 # MARCOACHING pour Android
 
-[Télécharger la version 0.19.4](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.4/Marcoaching-0.19.4.apk)
+[Télécharger la version 0.19.5](https://github.com/Comarounet/marcoaching-updates/raw/refs/tags/v0.19.5/Marcoaching-0.19.5.apk)
 
-Dans **Tes séances → Explorer le programme**, le stylo permet de modifier la séance affichée. Touchez un exercice pour régler les répétitions, les séries ou la charge. En mode modification, vous pouvez ajouter des exercices, les retirer ou changer leur ordre.
+Au démarrage d’une séance, les répétitions et le poids sont préremplis dans les champs, série par série, à partir de la dernière séance comparable enregistrée pour chaque exercice. Les séries supplémentaires validées la dernière fois sont également reprises.
 
-Dans la liste des séances, le **+** à gauche du bouton d’export crée une séance. Par défaut, elle est créée sans jour fixe. Les séances déjà démarrées gardent leur contenu.
+Tu peux valider directement une série si les valeurs te conviennent, ou corriger ses champs. Modifier le poids d’une série ne remplace pas les charges des autres séries reprises de l’historique.
 
 Android 8.0 minimum.
