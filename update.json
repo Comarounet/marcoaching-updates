@@ -1,7 +1,7 @@
 {
-  "versionName": "0.19.6",
-  "versionCode": 28,
+  "versionName": "0.19.7",
+  "versionCode": 29,
   "minSdk": 26,
-  "apkBytes": 33496029,
-  "sha256": "d8f377eeab38ee7f5c3aee6b7c92fd6fcd425d9fcace2120f363ec6a00a83863"
+  "apkBytes": 33512413,
+  "sha256": "85ef2c3618cca01dfc700454a298edf260cd7d436ebd4311d1129084917cd192"
 }
